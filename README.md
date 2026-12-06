@@ -202,3 +202,15 @@ Connections without a valid token are rejected.
 | Server → Client | `error`                | `{ message }`                              |
 
 `document-change` is broadcast to the other users in the room and saved to the database after 2 seconds without further changes. Users with view-only access get an `error` event instead.
+
+## Realtime Editor SnapShots:
+
+<img width="1917" height="965" alt="image" src="https://github.com/user-attachments/assets/d47113f0-fb25-4da1-945d-72456622bb5a" />
+
+<img width="1917" height="956" alt="image" src="https://github.com/user-attachments/assets/f1b4bd15-eacb-485b-888b-5e2e3f2f4bdf" />
+
+<img width="1917" height="962" alt="image" src="https://github.com/user-attachments/assets/ad9dfe5c-bb11-4198-8302-a0e1d7d2405e" />
+
+
+
+
